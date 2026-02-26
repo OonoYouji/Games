@@ -1,0 +1,38 @@
+{
+  "up": {
+    "posX": 580,
+    "posY": 590
+  },
+  "down": {
+    "posX": 580,
+    "posY": 650
+  },
+  "left": {
+    "posX": 520,
+    "posY": 650
+  },
+  "right": {
+    "posX": 640,
+    "posY": 650
+  },
+  "space": {
+    "posX": 800,
+    "posY": 650
+  },
+  "check": {
+    "posX": 895,
+    "posY": 650
+  },
+  "esc": {
+    "posX": 1210,
+    "posY": 650
+  },
+  "fkey": {
+    "posX": 1050,
+    "posY": 650
+  },
+  "goEx": {
+    "posX": 1120,
+    "posY": 650
+  }
+}

@@ -1,0 +1,110 @@
+{
+    "aabbDirection": 0,
+    "aabbEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "blendMode": 5,
+    "color": {
+        "a": 1.0,
+        "b": 0.658823549747467,
+        "g": 0.4941176474094391,
+        "r": 0.46666666865348816
+    },
+    "coneEmitter": {
+        "baseRadius": 0.30000001192092896,
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "height": 1.600000023841858,
+        "rotationEuler": {
+            "x": 1.090000033378601,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "topRadius": 1.0399999618530273
+    },
+    "count": 4,
+    "easingType": 4,
+    "emitterType": 3,
+    "frequency": 0.05000000074505806,
+    "frequencyEmitEnable": true,
+    "frequencyTime": 0.041966937482357025,
+    "hemiSphereEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "radius": 1.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "isUseBillboard": true,
+    "isUseScaledDeltaTime": false,
+    "lifeTime": 0.800000011920929,
+    "modelName": "plane.obj",
+    "moveToDirection": false,
+    "name": "playerMoveParticle",
+    "physics": {
+        "gravityDirection": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+        },
+        "gravityStrength": 128.0,
+        "reflectEnable": false,
+        "reflectFace": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "restitution": 0.0
+    },
+    "randomParticleColor": null,
+    "scale": {
+        "max": {
+            "x": 0.6000000238418579,
+            "y": 0.6000000238418579,
+            "z": 0.6000000238418579
+        },
+        "min": {
+            "x": 0.47999998927116394,
+            "y": 0.47999998927116394,
+            "z": 0.47999998927116394
+        }
+    },
+    "speed": 31.399999618530273,
+    "targetColor": {
+        "a": 1.0,
+        "b": 0.9254902005195618,
+        "g": 0.5960784554481506,
+        "r": 0.5960784554481506
+    },
+    "targetScale": {
+        "targetScaleMax": {
+            "x": 0.18000000715255737,
+            "y": 0.18000000715255737,
+            "z": 0.18000000715255737
+        },
+        "targetScaleMin": {
+            "x": 0.11999999731779099,
+            "y": 0.11999999731779099,
+            "z": 0.11999999731779099
+        }
+    },
+    "textureName": "circle"
+}

@@ -1,0 +1,110 @@
+{
+    "aabbDirection": 2,
+    "aabbEmitter": {
+        "center": {
+            "x": 0.12999999523162842,
+            "y": 0.0,
+            "z": 0.8700000047683716
+        },
+        "extent": {
+            "x": 2.200000047683716,
+            "y": 2.0,
+            "z": 2.9200000762939453
+        }
+    },
+    "blendMode": 5,
+    "color": {
+        "a": 1.0,
+        "b": 0.1764705926179886,
+        "g": 0.7882353067398071,
+        "r": 0.9921568632125854
+    },
+    "coneEmitter": {
+        "baseRadius": 1.0,
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "height": 2.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "topRadius": 2.0
+    },
+    "count": 3,
+    "easingType": 17,
+    "emitterType": 2,
+    "frequency": 0.10000000149011612,
+    "frequencyEmitEnable": true,
+    "frequencyTime": 0.0530141144990921,
+    "hemiSphereEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "radius": 1.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "isUseBillboard": true,
+    "isUseScaledDeltaTime": false,
+    "lifeTime": 0.4000000059604645,
+    "modelName": "rain.obj",
+    "moveToDirection": false,
+    "name": "dashBoardEffect",
+    "physics": {
+        "gravityDirection": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+        },
+        "gravityStrength": 2.6600000858306885,
+        "reflectEnable": false,
+        "reflectFace": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "restitution": 0.0
+    },
+    "randomParticleColor": null,
+    "scale": {
+        "max": {
+            "x": 0.3199999928474426,
+            "y": 1.600000023841858,
+            "z": 0.3199999928474426
+        },
+        "min": {
+            "x": 0.23999999463558197,
+            "y": 0.800000011920929,
+            "z": 0.23999999463558197
+        }
+    },
+    "speed": 6.0,
+    "targetColor": {
+        "a": 0.0,
+        "b": 0.08627451211214066,
+        "g": 0.3490196168422699,
+        "r": 0.886274516582489
+    },
+    "targetScale": {
+        "targetScaleMax": {
+            "x": 0.1599999964237213,
+            "y": 1.600000023841858,
+            "z": 0.1599999964237213
+        },
+        "targetScaleMin": {
+            "x": 0.14000000059604645,
+            "y": 1.0,
+            "z": 0.14000000059604645
+        }
+    },
+    "textureName": "circle"
+}

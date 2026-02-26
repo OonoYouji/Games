@@ -1,0 +1,9 @@
+{
+    "default_weak1": {
+        "Type": 1,
+        "activeTime": 1.899999976158142,
+        "damage": 7.0,
+        "endLagTime": 1.0,
+        "startupTime": 1.5
+    }
+}

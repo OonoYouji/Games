@@ -1,0 +1,39 @@
+{
+    "PuzzleCameraController": {
+        "cameraOffset": {
+            "x": 0.0,
+            "y": 4.130000114440918,
+            "z": -2.450000047683716
+        },
+        "lookAtOffset": {
+            "x": 0.0,
+            "y": 6.480000019073486,
+            "z": 0.0
+        }
+    },
+    "PuzzleClearChecker": {
+        "isClear_": false
+    },
+    "PuzzleClearEffect": {
+        "repeatCount_": 0,
+        "repeatTime_": 0.0,
+        "time_": 0.0
+    },
+    "PuzzleStage": {
+        "blockPosOffset_": {
+            "x": -1.100000023841858,
+            "y": 2.0,
+            "z": -0.8799999952316284
+        },
+        "initCallCount_": 1,
+        "magatamaHeight_": 0.15000000596046448,
+        "magatamaRotateValue_": 0.0833333358168602,
+        "stageFilePath_": "stage9.json"
+    },
+    "PuzzleStartController": {
+        "isFirstUpdate_": false,
+        "isStartedPuzzle_": true,
+        "startPuzzleDistance_": 4.0,
+        "toPlayerDistance_": 3.8506815433502197
+    }
+}

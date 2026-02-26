@@ -1,0 +1,34 @@
+{
+  "start": {
+    "posX": 640,
+    "posY": 580
+  },
+  "continue": {
+    "posX": 640,
+    "posY": 500
+  },
+  "A_Button": {
+    "posX": 890,
+    "posY": 500
+  },
+  "check": {
+    "posX": 970,
+    "posY": 500
+  },
+  "Select_Stick": {
+    "posX": 100,
+    "posY": 580
+  },
+  "up": {
+    "posX": 100,
+    "posY": 520
+  },
+  "down": {
+    "posX": 100,
+    "posY": 645
+  },
+  "X_Button": {
+    "posX": 1130,
+    "posY": 650
+  }
+}

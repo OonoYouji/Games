@@ -1,0 +1,40 @@
+
+{
+    "undo":{
+        "posX":70,
+        "posY":440
+    },
+    "B_Button":{
+        "posX":150,
+        "posY":435
+    },
+    "reset":{
+        "posX":70,
+        "posY":535
+    },
+    "X_Button":{
+        "posX":150,
+        "posY":540
+    },
+    "pause":{
+        "posX":70,
+        "posY":655
+    },
+    "Bar":{
+        "posX":150,
+        "posY":655
+    }
+    ,
+    "undo_Letter": {
+        "posX": 130,
+        "posY": 390
+    },
+    "reset_Letter": {
+        "posX": 130,
+        "posY": 490
+    },
+    "pause_Letter": {
+        "posX": 140,
+        "posY": 605
+    }
+}

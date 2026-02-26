@@ -1,0 +1,11 @@
+{
+    "longJump_1": {
+        "Type": 8,
+        "activeTime": 0.7599999904632568,
+        "distance": 36.20000076293945,
+        "endLagTime": 0.4000000059604645,
+        "jumpSpeed": 17.5,
+        "mass": 1.600000023841858,
+        "startupTime": 0.5
+    }
+}

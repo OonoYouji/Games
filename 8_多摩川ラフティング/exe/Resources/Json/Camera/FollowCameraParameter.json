@@ -1,0 +1,11 @@
+{
+    "interLerpRate": 0.5,
+    "interLerpRateRight": 0.5,
+    "offsetTranslate": {
+        "x": 0.0,
+        "y": 9.999996185302734,
+        "z": -33.00001525878906
+    },
+    "rotateLerpRate": 50.0,
+    "rotateX": 0.18000000715255737
+}

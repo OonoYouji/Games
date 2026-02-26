@@ -1,0 +1,17 @@
+{
+    "stageLayer-1": {
+        "isPerformance": 1
+    },
+    "stageLayer0": {
+        "isPerformance": 1
+    },
+    "stageLayer1": {
+        "isPerformance": 0
+    },
+    "stageLayer2": {
+        "isPerformance": 0
+    },
+    "stageLayer3": {
+        "isPerformance": 0
+    }
+}

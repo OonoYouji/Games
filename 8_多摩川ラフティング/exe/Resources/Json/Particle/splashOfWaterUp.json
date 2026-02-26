@@ -1,0 +1,105 @@
+{
+    "aabbDirection": 0,
+    "aabbEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "blendMode": 5,
+    "color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 0.6980395317077637,
+        "r": 0.0
+    },
+    "coneEmitter": {
+        "baseRadius": 1.5,
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "height": 2.5,
+        "rotationEuler": {
+            "x": -0.75,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "topRadius": 3.0
+    },
+    "count": 10,
+    "easingType": null,
+    "emitterType": 3,
+    "frequency": 4.0,
+    "frequencyEmitEnable": false,
+    "frequencyTime": 0.0,
+    "hemiSphereEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "radius": 1.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "isUseBillboard": true,
+    "isUseScaledDeltaTime": false,
+    "lifeTime": 0.699999988079071,
+    "modelName": "plane.obj",
+    "moveToDirection": false,
+    "name": "demoParticle",
+    "physics": {
+        "gravityDirection": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+        },
+        "gravityStrength": 18.0,
+        "reflectEnable": false,
+        "reflectFace": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "restitution": 0.0
+    },
+    "randomParticleColor": null,
+    "scale": {
+        "max": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 0.5
+        },
+        "min": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 0.5
+        }
+    },
+    "speed": 50.0,
+    "targetColor": null,
+    "targetScale": {
+        "targetScaleMax": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "targetScaleMin": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "textureName": "boatMove"
+}

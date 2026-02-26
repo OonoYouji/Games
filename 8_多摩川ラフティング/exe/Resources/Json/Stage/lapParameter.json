@@ -1,0 +1,18 @@
+{
+    "currentLapPos": {
+        "x": 64.0,
+        "y": 653.0
+    },
+    "diagonalLinePos": {
+        "x": 104.0,
+        "y": 655.0
+    },
+    "lapBackgroundPos": {
+        "x": 108.0,
+        "y": 654.0
+    },
+    "maxLapPos": {
+        "x": 144.0,
+        "y": 656.0
+    }
+}

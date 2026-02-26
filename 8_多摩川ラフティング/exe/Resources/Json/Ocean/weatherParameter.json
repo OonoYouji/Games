@@ -1,0 +1,15 @@
+{
+    "cloudParameter_amplitude": 0.800000011920929,
+    "cloudParameter_frequency": 1.1200000047683716,
+    "cloudParameter_speed": 1.0,
+    "cloudParameter_wavelength": 0.019999999552965164,
+    "rainParameter_amplitude": 1.0,
+    "rainParameter_frequency": 1.2599999904632568,
+    "rainParameter_speed": 1.0,
+    "rainParameter_wavelength": 0.019999999552965164,
+    "sunParameter_amplitude": 0.5299999713897705,
+    "sunParameter_frequency": 1.0,
+    "sunParameter_speed": 1.0,
+    "sunParameter_wavelength": 0.019999999552965164,
+    "weatherTransitionTime": 4.0
+}

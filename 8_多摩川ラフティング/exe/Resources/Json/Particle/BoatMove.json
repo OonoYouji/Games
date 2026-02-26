@@ -1,0 +1,105 @@
+{
+    "aabbDirection": 0,
+    "aabbEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "blendMode": 1,
+    "color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+    },
+    "coneEmitter": {
+        "baseRadius": 1.0,
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "height": 5.0,
+        "rotationEuler": {
+            "x": 1.2000000476837158,
+            "y": 0.0,
+            "z": 1.0199999809265137
+        },
+        "topRadius": 5.0
+    },
+    "count": 1,
+    "easingType": null,
+    "emitterType": 3,
+    "frequency": 0.10000000149011612,
+    "frequencyEmitEnable": false,
+    "frequencyTime": 0.0,
+    "hemiSphereEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "radius": 1.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "isUseBillboard": true,
+    "isUseScaledDeltaTime": false,
+    "lifeTime": 0.7000000476837158,
+    "modelName": "plane.obj",
+    "moveToDirection": false,
+    "name": "demoParticle",
+    "physics": {
+        "gravityDirection": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+        },
+        "gravityStrength": 80.0,
+        "reflectEnable": false,
+        "reflectFace": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "restitution": 0.0
+    },
+    "randomParticleColor": null,
+    "scale": {
+        "max": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+        },
+        "min": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+        }
+    },
+    "speed": 30.0,
+    "targetColor": null,
+    "targetScale": {
+        "targetScaleMax": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "targetScaleMin": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "textureName": "boatMove"
+}

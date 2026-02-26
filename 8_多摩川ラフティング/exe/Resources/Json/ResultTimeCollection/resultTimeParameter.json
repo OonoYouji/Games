@@ -1,0 +1,16 @@
+{
+    "offsetX": 164.0,
+    "timeCoronPosX": 142.0,
+    "timeCoronSize": 72.0,
+    "timeDecimalSpancing": 44.0,
+    "timeMinutesSpancing": 0.0,
+    "timePointPos": {
+        "x": 54.0,
+        "y": 16.0
+    },
+    "timePointSize": 72.0,
+    "timePointSubordinatePosX": 72.0,
+    "timeSecondsSpancing": 44.0,
+    "timeSubordinateSizeScale": 0.5600000023841858,
+    "timeTopSizeScale": 0.699999988079071
+}

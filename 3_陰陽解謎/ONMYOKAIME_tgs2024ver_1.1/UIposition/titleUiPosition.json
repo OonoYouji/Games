@@ -1,0 +1,18 @@
+{
+    "start":{
+        "posX":640,
+        "posY":550
+    },
+    "space":{
+        "posX":905,
+        "posY":550
+    },
+    "check":{
+        "posX":1005,
+        "posY":550
+    },
+    "fkey":{
+        "posX":1130,
+        "posY":650
+    }
+}

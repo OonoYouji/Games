@@ -1,0 +1,105 @@
+{
+    "aabbDirection": 3,
+    "aabbEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 8.0,
+            "z": 0.0
+        },
+        "extent": {
+            "x": 48.0,
+            "y": 1.0,
+            "z": 48.0
+        }
+    },
+    "blendMode": 2,
+    "color": null,
+    "coneEmitter": {
+        "baseRadius": 1.0,
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "height": 2.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "topRadius": 2.0
+    },
+    "count": 16,
+    "easingType": 14,
+    "emitterType": 2,
+    "frequency": 0.10000000149011612,
+    "frequencyEmitEnable": true,
+    "frequencyTime": 0.013573013246059418,
+    "hemiSphereEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "radius": 1.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "isUseBillboard": true,
+    "isUseScaledDeltaTime": false,
+    "lifeTime": 1.0,
+    "modelName": "rain.obj",
+    "moveToDirection": true,
+    "name": "rain",
+    "physics": {
+        "gravityDirection": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "gravityStrength": 12.8100004196167,
+        "reflectEnable": false,
+        "reflectFace": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "restitution": 0.0
+    },
+    "randomParticleColor": 5,
+    "scale": {
+        "max": {
+            "x": 0.20000000298023224,
+            "y": 5.0,
+            "z": 0.20000000298023224
+        },
+        "min": {
+            "x": 0.1599999964237213,
+            "y": 2.0,
+            "z": 0.1599999964237213
+        }
+    },
+    "speed": 26.0,
+    "targetColor": {
+        "a": 0.0,
+        "b": 0.886274516582489,
+        "g": 0.16728724539279938,
+        "r": 0.08627449721097946
+    },
+    "targetScale": {
+        "targetScaleMax": {
+            "x": 0.1599999964237213,
+            "y": 1.600000023841858,
+            "z": 0.1599999964237213
+        },
+        "targetScaleMin": {
+            "x": 0.14000000059604645,
+            "y": 1.0,
+            "z": 0.14000000059604645
+        }
+    },
+    "textureName": "circle"
+}

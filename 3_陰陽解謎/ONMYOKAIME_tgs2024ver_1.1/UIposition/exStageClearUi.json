@@ -1,0 +1,30 @@
+{
+    "space": {
+        "posX": 1100,
+        "posY": 445
+    },
+    "undo":{
+        "posX":70,
+        "posY":510
+    },
+    "bKey":{
+        "posX":140,
+        "posY":510
+    },
+    "reset":{
+        "posX":70,
+        "posY":580
+    },
+    "rKey":{
+        "posX":140,
+        "posY":580
+    },
+    "pause":{
+        "posX":70,
+        "posY":650
+    },
+    "esc":{
+        "posX":140,
+        "posY":650
+    }
+}

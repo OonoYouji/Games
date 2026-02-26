@@ -1,0 +1,2365 @@
+{
+    "entities": [
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "maxSlopeAngle": 50.099998474121094,
+                    "type": "TerrainCollider"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "brushRadius": 63.571998596191406,
+                    "brushStrength": 1.0,
+                    "enable": 1,
+                    "isRenderingProcedural": true,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 9
+                    },
+                    "splattingTexPath0": "./Assets/Textures/Terrain/glass.png",
+                    "splattingTexPath1": "./Assets/Textures/Terrain/soil.png",
+                    "splattingTexPath2": "./Packages/Textures/Rock.png",
+                    "splattingTexPath3": "./Packages/Textures/uvChecker.png",
+                    "type": "Terrain"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "distributionTexturePath": "",
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "28ffd69adbf57b087144c5cd8201982e"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 9
+                    },
+                    "maxGrassCount": 2250000,
+                    "type": "GrassField"
+                }
+            ],
+            "guid": {
+                "guid": "d10135fb47c7523c0b50307ab7758e68"
+            },
+            "id": 1,
+            "name": "Terrain",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 500.0,
+                        "y": 0.0,
+                        "z": 500.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1000.0,
+                        "y": 1000.0,
+                        "z": 1000.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "texturePath": "./Packages/Textures/kloofendal_48d_partly_cloudy_puresky_2k.dds",
+                    "type": "Skybox"
+                }
+            ],
+            "guid": {
+                "guid": "e220aad7adf358d110d17390807e1dd8"
+            },
+            "id": 2,
+            "name": "Skybox",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "color": {
+                        "w": 1.0,
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "direction": {
+                        "x": 0.7034269571304321,
+                        "y": -0.7087079882621765,
+                        "z": 0.05406954512000084
+                    },
+                    "enable": 1,
+                    "intensity": 1.5,
+                    "type": "DirectionalLight"
+                },
+                {
+                    "cameraType": 1,
+                    "enable": 1,
+                    "farClip": 1200.0,
+                    "fovY": 0.27000001072883606,
+                    "isDrawFrustum": true,
+                    "isMainCamera": false,
+                    "nearClip": 0.10000000149011612,
+                    "type": "CameraComponent"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": -133.55303955078125,
+                        "y": 364.254638671875,
+                        "z": 289.98779296875
+                    },
+                    "rotate": {
+                        "w": 0.677534282207489,
+                        "x": 0.28154411911964417,
+                        "y": 0.6274536848068237,
+                        "z": -0.2607334852218628
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "baseLightPos": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "enable": 1,
+                    "lightLength": 500.0,
+                    "orthographicSize": {
+                        "x": 160.0,
+                        "y": 90.0
+                    },
+                    "pcfRadius": 4,
+                    "scaleFactor": 2.5299999713897705,
+                    "shadowBias": 0.0010000000474974513,
+                    "shadowDarkness": 0.6499999761581421,
+                    "texelSizeShadow": {
+                        "x": 0.0006249999860301614,
+                        "y": 0.0011111111380159855
+                    },
+                    "type": "ShadowCaster"
+                }
+            ],
+            "guid": {
+                "guid": "c340ad7867ad5e4a8daa5f13544ac537"
+            },
+            "id": 3,
+            "name": "DirectionalLight",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "cameraType": 0,
+                    "enable": 1,
+                    "farClip": 1000.0,
+                    "fovY": 0.699999988079071,
+                    "isDrawFrustum": true,
+                    "isMainCamera": true,
+                    "nearClip": 0.10000000149011612,
+                    "type": "CameraComponent"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 218.16043090820313,
+                        "y": 9.900634765625,
+                        "z": 317.0225524902344
+                    },
+                    "rotate": {
+                        "w": 0.9793257713317871,
+                        "x": 0.1371595561504364,
+                        "y": 0.14725174009799957,
+                        "z": -0.020623354241251945
+                    },
+                    "scale": {
+                        "x": 1.0001944303512573,
+                        "y": 1.0000001192092896,
+                        "z": 1.0000008344650269
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "baed88fb05850b4ff631c912d611e3a3"
+            },
+            "id": 4,
+            "name": "Camera",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 221.07159423828125,
+                        "y": 2.4222075939178467,
+                        "z": 326.48431396484375
+                    },
+                    "rotate": {
+                        "w": 0.7071067690849304,
+                        "x": 0.0,
+                        "y": 0.7071067690849304,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0000050067901611,
+                        "y": 1.0000050067901611,
+                        "z": 1.0000050067901611
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "Player"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.0,
+                    "state": "Dynamic",
+                    "type": "SphereCollider"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/Entity/Animal/Wolf.obj",
+                    "type": "MeshRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "df274d3ee52318428b3869cddb073790"
+            },
+            "id": 5,
+            "name": "Player",
+            "parent": null,
+            "prefabName": "Player.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 80.0,
+                        "y": 80.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "a8aebcc738124610fa3680b569d6a25f"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 0
+                    },
+                    "type": "SpriteRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "5bca1f9b6b02d04e880a0a1845e689f8"
+            },
+            "id": 9,
+            "name": "PlayerOperateUI",
+            "parent": 6,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "cameraType": 1,
+                    "enable": 1,
+                    "farClip": 1000.0,
+                    "fovY": 0.699999988079071,
+                    "isDrawFrustum": false,
+                    "isMainCamera": true,
+                    "nearClip": 0.10000000149011612,
+                    "type": "CameraComponent"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "630ddbfe9aef52d6d1d1946ff05a080d"
+            },
+            "id": 8,
+            "name": "2DCamera",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 120.0,
+                        "y": 0.0,
+                        "z": -42.33762741088867
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 128.0,
+                        "y": 64.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "0d8f243c87f4ef8999156336c87d7653"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 0
+                    },
+                    "type": "SpriteRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "d7da42b4faabc645e79caccdcbf23d31"
+            },
+            "id": 7,
+            "name": "PlayerOperateText",
+            "parent": 6,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": -875.7000122070313,
+                        "y": 446.70001220703125,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 0.75
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "800da872f402d77dfab204f420258ea8"
+            },
+            "id": 6,
+            "name": "PlayerUIs",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 228.32765197753906,
+                        "y": 1.389177918434143,
+                        "z": 330.8933410644531
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "a4a73897821ffc9b90465b2f3271d4ca"
+            },
+            "id": 10,
+            "name": "PuzzleStand",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 186.406005859375,
+                        "y": 26.97100067138672,
+                        "z": 298.5350036621094
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 10.0,
+                        "y": 10.0,
+                        "z": 10.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Packages/Models/primitive/cube.obj",
+                    "type": "MeshRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "855497a8fe8f87e68bf6ee4d2f58cca6"
+            },
+            "id": 11,
+            "name": "Cube",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 211.2398681640625,
+                        "y": 10.076932907104492,
+                        "z": 321.94171142578125
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 6.0,
+                        "y": 6.0,
+                        "z": 6.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "radius": 6.0,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 9
+                    },
+                    "meshPath": "./Packages/Models/primitive/sphere.obj",
+                    "type": "MeshRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "15f6dd73ee55d632f20029ef7044a148"
+            },
+            "id": 12,
+            "name": "NewEntity",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 212.60557556152344,
+                        "y": 3.4000000953674316,
+                        "z": 314.48291015625
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 6.0,
+                        "y": 6.0,
+                        "z": 6.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "size": {
+                        "x": 12.0,
+                        "y": 12.0,
+                        "z": 12.0
+                    },
+                    "state": "Static",
+                    "type": "BoxCollider"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 9
+                    },
+                    "meshPath": "./Packages/Models/primitive/cube.obj",
+                    "type": "MeshRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "5b5e5c44d37b4b6dfb228c4e05ad3800"
+            },
+            "id": 13,
+            "name": "NewEntity_1",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 219.15432739257813,
+                        "y": 0.7857198715209961,
+                        "z": 309.59027099609375
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 6.0,
+                        "y": 6.0,
+                        "z": 6.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "size": {
+                        "x": 12.0,
+                        "y": 12.0,
+                        "z": 12.0
+                    },
+                    "state": "Static",
+                    "type": "BoxCollider"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 9
+                    },
+                    "meshPath": "./Packages/Models/primitive/cube.obj",
+                    "type": "MeshRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "fd259fd5acc2126d1f2e760353d81ff8"
+            },
+            "id": 14,
+            "name": "NewEntity_1",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleManager"
+                        }
+                    ],
+                    "type": "Script"
+                }
+            ],
+            "guid": {
+                "guid": "3dee83cd303f8bf73d1c01dfb127da5c"
+            },
+            "id": 15,
+            "name": "PuzzleStandParent",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 237.17247009277344,
+                        "y": 1.3891798257827759,
+                        "z": 336.3711242675781
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "2c3c82744b01b4b5d68d826becf4837e"
+            },
+            "id": 16,
+            "name": "PuzzleStand_1",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 250.71591186523438,
+                        "y": 1.3891817331314087,
+                        "z": 337.2538146972656
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "69a44c01afb3c1447d93f6ba34da5d5e"
+            },
+            "id": 17,
+            "name": "PuzzleStand_2",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 266.3714904785156,
+                        "y": 1.3891780376434326,
+                        "z": 335.8478698730469
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "60ffc792bbf2d7e68370a3bdc0236a06"
+            },
+            "id": 18,
+            "name": "PuzzleStand_3",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 282.9986572265625,
+                        "y": 1.3891786336898804,
+                        "z": 336.88568115234375
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "cff0a9de02e7b2c10143ef66712d24b4"
+            },
+            "id": 19,
+            "name": "PuzzleStand_4",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 280.95050048828125,
+                        "y": 1.3891773223876953,
+                        "z": 318.47930908203125
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "cc85416e18fcfb1147c821dfa7062cb9"
+            },
+            "id": 20,
+            "name": "PuzzleStand_5",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 272.2015686035156,
+                        "y": 1.3891773223876953,
+                        "z": 314.3852233886719
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "3df87d851c464c434c207a479aa86fa8"
+            },
+            "id": 21,
+            "name": "PuzzleStand_6",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 257.2098388671875,
+                        "y": 1.3891774415969849,
+                        "z": 312.81378173828125
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "af0ac2e228f6e53beb755ab6d972cf2c"
+            },
+            "id": 22,
+            "name": "PuzzleStand_7",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 244.02664184570313,
+                        "y": 1.3891775608062744,
+                        "z": 308.9343566894531
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "368496c19d73ecf4407d14025778b37d"
+            },
+            "id": 23,
+            "name": "PuzzleStand_8",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 247.51341247558594,
+                        "y": 1.3891774415969849,
+                        "z": 296.80242919921875
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "fa2de3044232e516f491d5ded69c87cc"
+            },
+            "id": 24,
+            "name": "PuzzleStand_9",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 260.18902587890625,
+                        "y": 1.3891773223876953,
+                        "z": 296.4219665527344
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "0e1cba6940e4a6ef012a904e560f9dfd"
+            },
+            "id": 25,
+            "name": "PuzzleStand_10",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 271.9512634277344,
+                        "y": 1.3891772031784058,
+                        "z": 298.708740234375
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "e20e7e653e4074a80d2d93335bd02f5f"
+            },
+            "id": 26,
+            "name": "PuzzleStand_11",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 279.5186767578125,
+                        "y": 1.3891772031784058,
+                        "z": 302.4235534667969
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "6fc2445080682066ee1febbd66b73dfe"
+            },
+            "id": 27,
+            "name": "PuzzleStand_12",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 291.0647277832031,
+                        "y": 0.7807828187942505,
+                        "z": 308.81842041015625
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "99630a4f9061a30bfa9a863d3692f783"
+            },
+            "id": 28,
+            "name": "PuzzleStand_13",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 302.9333190917969,
+                        "y": 1.3891769647598267,
+                        "z": 310.0164794921875
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "c53db9d287028fa760112da358d6aebd"
+            },
+            "id": 29,
+            "name": "PuzzleStand_14",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 301.6047668457031,
+                        "y": 0.7118347883224487,
+                        "z": 326.1637878417969
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "38e6151a308fc83b4606e3d4e44f925a"
+            },
+            "id": 30,
+            "name": "PuzzleStand_15",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 307.5804748535156,
+                        "y": 1.3891769647598267,
+                        "z": 334.71136474609375
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "14196fa931d9b8c11196cdd7eca20cf6"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "meshPath": "./Assets/Models/objects/PuzzleStand/PuzzleStand.obj",
+                    "type": "MeshRenderer"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "PuzzleStartController"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleStage"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearChecker"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleClearEffect"
+                        },
+                        {
+                            "enable": true,
+                            "name": "PuzzleCameraController"
+                        }
+                    ],
+                    "type": "Script"
+                },
+                {
+                    "enable": 1,
+                    "radius": 1.7000000476837158,
+                    "state": "Static",
+                    "type": "SphereCollider"
+                }
+            ],
+            "guid": {
+                "guid": "e54d482254022839bbe72903c0469db2"
+            },
+            "id": 31,
+            "name": "PuzzleStand_16",
+            "parent": 15,
+            "prefabName": "PuzzleStand.prefab"
+        }
+    ]
+}

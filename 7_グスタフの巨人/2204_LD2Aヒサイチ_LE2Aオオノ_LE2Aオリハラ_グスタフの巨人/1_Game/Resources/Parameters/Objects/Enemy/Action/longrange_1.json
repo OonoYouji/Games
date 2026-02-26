@@ -1,0 +1,14 @@
+{
+    "longrange_1": {
+        "Type": 7,
+        "activeTime": 2.700000047683716,
+        "bulletFireInterval": 0.20000000298023224,
+        "bulletScale": 1.899999976158142,
+        "bulletSpawnOffsetZ": 0.800000011920929,
+        "bulletSpeed": 41.70000076293945,
+        "damage": 10.0,
+        "endLagTime": 1.100000023841858,
+        "rotateMaxSpeed": 2.299999952316284,
+        "startupTime": 1.100000023841858
+    }
+}

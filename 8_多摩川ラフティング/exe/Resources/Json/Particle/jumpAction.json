@@ -1,0 +1,110 @@
+{
+    "aabbDirection": 0,
+    "aabbEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "blendMode": 2,
+    "color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+    },
+    "coneEmitter": {
+        "baseRadius": 0.25,
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "height": 0.10000000149011612,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "topRadius": 4.0
+    },
+    "count": 20,
+    "easingType": null,
+    "emitterType": 0,
+    "frequency": 4.0,
+    "frequencyEmitEnable": false,
+    "frequencyTime": 0.0,
+    "hemiSphereEmitter": {
+        "center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "radius": 4.0,
+        "rotationEuler": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    },
+    "isUseBillboard": true,
+    "isUseScaledDeltaTime": false,
+    "lifeTime": 0.5,
+    "modelName": "plane.obj",
+    "moveToDirection": false,
+    "name": "jumpActionParticle",
+    "physics": {
+        "gravityDirection": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+        },
+        "gravityStrength": 0.0,
+        "reflectEnable": false,
+        "reflectFace": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "restitution": 0.0
+    },
+    "randomParticleColor": null,
+    "scale": {
+        "max": {
+            "x": 2.0,
+            "y": 2.0,
+            "z": 2.0
+        },
+        "min": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+        }
+    },
+    "speed": 50.0,
+    "targetColor": {
+        "a": 1.0,
+        "b": 0.0,
+        "g": 0.0,
+        "r": 0.0
+    },
+    "targetScale": {
+        "targetScaleMax": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+        },
+        "targetScaleMin": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+        }
+    },
+    "textureName": "starCircle"
+}

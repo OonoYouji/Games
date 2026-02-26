@@ -1,0 +1,14 @@
+{
+    "damping": 0.8199999928474426,
+    "gravity": 5.0,
+    "jumpActionPow": {
+        "x": 1.2000000476837158,
+        "y": 10.0,
+        "z": 1.2000000476837158
+    },
+    "leftStickLerpSpeed": 0.012000000104308128,
+    "mass": 1.0,
+    "speed": 90.0,
+    "spring_constant": 10.0,
+    "velocityPowY": 0.8999999761581421
+}

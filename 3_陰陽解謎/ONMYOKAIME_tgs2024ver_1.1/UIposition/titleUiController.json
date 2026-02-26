@@ -1,0 +1,18 @@
+{
+    "start":{
+        "posX":640,
+        "posY":550
+    },
+    "A_Button":{
+        "posX":890,
+        "posY":550
+    },
+  "check": {
+    "posX": 970,
+    "posY": 550
+  }, 
+    "X_Button":{
+        "posX":1130,
+        "posY":650
+    }
+}

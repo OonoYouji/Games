@@ -1,0 +1,22 @@
+{
+    "test": {
+        "StartTimeOffset": 0.0,
+        "adaptVec2AxisType": 1,
+        "amplitude": 0.0,
+        "backRatio": 0.0,
+        "endValue": [
+            10.989999771118164,
+            5.0
+        ],
+        "finishOffsetTime": 0.0,
+        "finishType": 1,
+        "maxTime": 0.20000000298023224,
+        "period": 0.0,
+        "startValue": [
+            15.010000228881836,
+            2.3499999046325684
+        ],
+        "type": 1,
+        "waitTime": 0.0
+    }
+}

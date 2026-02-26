@@ -1,0 +1,29 @@
+{
+    "Player": {
+        "cameraOffset": {
+            "x": 0.0,
+            "y": -5.0,
+            "z": -9.0
+        },
+        "dushSpeed": 12.0,
+        "height": 0.0,
+        "isDushing": false,
+        "isOperating_": false,
+        "jumpPower": 5.0,
+        "lastRotationY_": 1.5707963705062866,
+        "lookAtOffset": {
+            "x": 0.0,
+            "y": 4.650000095367432,
+            "z": 0.0
+        },
+        "maxCameraRotationAngleX": 45.0,
+        "minCameraRotationAngleX": 0.0,
+        "moveSpeed": 8.0,
+        "prevIsOperating_": false,
+        "sphericalCoord": {
+            "x": 0.7853981852531433,
+            "y": -77.35540008544922,
+            "z": -8.0
+        }
+    }
+}

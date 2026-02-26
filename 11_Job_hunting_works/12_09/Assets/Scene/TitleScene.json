@@ -1,0 +1,537 @@
+{
+    "entities": [
+        {
+            "components": [
+                {
+                    "cameraType": 0,
+                    "enable": 1,
+                    "farClip": 1000.0,
+                    "fovY": 0.699999988079071,
+                    "isDrawFrustum": false,
+                    "isMainCamera": true,
+                    "nearClip": 0.10000000149011612,
+                    "type": "CameraComponent"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 216.67300415039063,
+                        "y": 12.73900032043457,
+                        "z": 304.4129943847656
+                    },
+                    "rotate": {
+                        "w": 0.8554604649543762,
+                        "x": 0.030381614342331886,
+                        "y": 0.5166504383087158,
+                        "z": -0.018348801881074905
+                    },
+                    "scale": {
+                        "x": 1.000012993812561,
+                        "y": 1.0000139474868774,
+                        "z": 1.000016450881958
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "89c8464f3d822b14d1f3a11a08fafef1"
+            },
+            "id": 1,
+            "name": "Camera",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "cameraType": 1,
+                    "enable": 1,
+                    "farClip": 1000.0,
+                    "fovY": 0.699999988079071,
+                    "isDrawFrustum": false,
+                    "isMainCamera": false,
+                    "nearClip": 0.10000000149011612,
+                    "type": "CameraComponent"
+                },
+                {
+                    "color": {
+                        "w": 1.0,
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "direction": {
+                        "x": 0.9497724175453186,
+                        "y": -0.3129415512084961,
+                        "z": 0.0
+                    },
+                    "enable": 1,
+                    "intensity": 1.0,
+                    "type": "DirectionalLight"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": -125.25872802734375,
+                        "y": 106.6214599609375,
+                        "z": 448.4129943847656
+                    },
+                    "rotate": {
+                        "w": 0.6981713175773621,
+                        "x": 0.11205759644508362,
+                        "y": 0.6981713175773621,
+                        "z": -0.11205759644508362
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "baseLightPos": {
+                        "x": -57.0,
+                        "y": 0.0,
+                        "z": 144.0
+                    },
+                    "enable": 1,
+                    "lightLength": 300.0,
+                    "orthographicSize": {
+                        "x": 1920.0,
+                        "y": 1080.0
+                    },
+                    "pcfRadius": 3,
+                    "scaleFactor": 0.30000001192092896,
+                    "shadowBias": 0.004999999888241291,
+                    "shadowDarkness": 0.5299999713897705,
+                    "texelSizeShadow": {
+                        "x": 0.0005208333604969084,
+                        "y": 0.0009259259095415473
+                    },
+                    "type": "ShadowCaster"
+                }
+            ],
+            "guid": {
+                "guid": "effa8cac97a187405b2c6da6d117ce11"
+            },
+            "id": 2,
+            "name": "DirectionalLight",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "cameraType": 1,
+                    "enable": 1,
+                    "farClip": 1000.0,
+                    "fovY": 0.699999988079071,
+                    "isDrawFrustum": false,
+                    "isMainCamera": true,
+                    "nearClip": 0.10000000149011612,
+                    "type": "CameraComponent"
+                },
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "347afe840a0c22173561700d18a64a6f"
+            },
+            "id": 3,
+            "name": "2DCamera",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 794.0,
+                        "y": 323.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "46081fabb6f90015b24735dfa1f125e3"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 0
+                    },
+                    "type": "SpriteRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "e27bf3c69062f713c75a23f98e2360a2"
+            },
+            "id": 4,
+            "name": "TitleSprite",
+            "parent": 9,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "brushRadius": 55.2130012512207,
+                    "brushStrength": 0.375,
+                    "enable": 1,
+                    "isRenderingProcedural": true,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 9
+                    },
+                    "splattingTexPath0": "./Assets/Textures/Terrain/glass.png",
+                    "splattingTexPath1": "./Assets/Textures/Terrain/soil.png",
+                    "splattingTexPath2": "./Packages/Textures/uvChecker.png",
+                    "splattingTexPath3": "./Packages/Textures/uvChecker.png",
+                    "type": "Terrain"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "distributionTexturePath": "",
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "28ffd69adbf57b087144c5cd8201982e"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 1
+                    },
+                    "maxGrassCount": 2250000,
+                    "type": "GrassField"
+                }
+            ],
+            "guid": {
+                "guid": "4d231e8074ed82f6c186044ec4537372"
+            },
+            "id": 5,
+            "name": "Terrain",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "scripts": [
+                        {
+                            "enable": true,
+                            "name": "TitleScript"
+                        },
+                        {
+                            "enable": true,
+                            "name": "SceneLoader"
+                        }
+                    ],
+                    "type": "Script"
+                }
+            ],
+            "guid": {
+                "guid": "3632f81f39ae8fee45aa7ff0fa866c1d"
+            },
+            "id": 6,
+            "name": "TitleScript",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 500.0,
+                        "y": 0.0,
+                        "z": 500.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1000.0,
+                        "y": 1000.0,
+                        "z": 1000.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "61fb45e6c1176c54aff2d0a5dee9d36b"
+            },
+            "id": 7,
+            "name": "Skybox",
+            "parent": null,
+            "prefabName": "Skybox.prefab"
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": -226.1999969482422,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 0.9999998807907104,
+                        "x": -5.208971197134815e-05,
+                        "y": -0.0004999985685572028,
+                        "z": 2.8113083317293786e-05
+                    },
+                    "scale": {
+                        "x": 128.0,
+                        "y": 128.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "material": {
+                        "baseColor": {
+                            "w": 1.0,
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "baseTextureGuid": {
+                            "guid": "7f5868ac5097bb270f707527ec7945fe"
+                        },
+                        "guid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "normalTextureGuid": {
+                            "guid": "00000000000000000000000000000000"
+                        },
+                        "postEffectFlags": 3452816832
+                    },
+                    "type": "SpriteRenderer"
+                }
+            ],
+            "guid": {
+                "guid": "729d4799a7313367aa95c268d6a6dd52"
+            },
+            "id": 8,
+            "name": "StartUI",
+            "parent": 9,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                }
+            ],
+            "guid": {
+                "guid": "52d7aee1f3ace40c8b776650a43ec111"
+            },
+            "id": 9,
+            "name": "SpriteParent",
+            "parent": null,
+            "prefabName": ""
+        },
+        {
+            "components": [
+                {
+                    "enable": 1,
+                    "matrixCalcFlags": 7,
+                    "position": {
+                        "x": 500.0,
+                        "y": 0.0,
+                        "z": 500.0
+                    },
+                    "rotate": {
+                        "w": 1.0,
+                        "x": 0.0,
+                        "y": -0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1000.0,
+                        "y": 1000.0,
+                        "z": 1000.0
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "type": "Variables"
+                },
+                {
+                    "enable": 1,
+                    "texturePath": "./Packages/Textures/kloofendal_48d_partly_cloudy_puresky_2k.dds",
+                    "type": "Skybox"
+                }
+            ],
+            "guid": {
+                "guid": "b74abcaedb8007a5657e192065bb804d"
+            },
+            "id": 10,
+            "name": "Skybox_1",
+            "parent": 2,
+            "prefabName": ""
+        }
+    ]
+}

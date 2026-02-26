@@ -1,0 +1,30 @@
+{
+  "Select_Stick": {
+    "posX": 190,
+    "posY": 500
+  },
+  "A_Button": {
+    "posX": 380,
+    "posY": 500
+  },
+  "Bar": {
+    "posX": 1210,
+    "posY": 650
+  },
+  "X_Button": {
+    "posX": 1030,
+    "posY": 650
+  },
+  "goEx": {
+    "posX": 1110,
+    "posY": 650
+  },
+  "decision_Letter": {
+    "posX": 425,
+    "posY": 560
+  },
+  "select_Letter": {
+    "posX": 225,
+    "posY": 560
+  }
+}

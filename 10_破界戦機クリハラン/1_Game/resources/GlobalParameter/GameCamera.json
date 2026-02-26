@@ -1,0 +1,48 @@
+{
+    "GameCamera": {
+        "RotateOffsetX": 0.0,
+        "baseCameraOffset": [
+            0.0,
+            4.260000228881836,
+            0.0
+        ],
+        "cameraDistance": 20.0,
+        "cameraHeight": 4.5,
+        "cameraOffset": [
+            0.0,
+            3.700000047683716,
+            -14.100000381469727
+        ],
+        "cameraXOffsetMax": 6.0,
+        "cameraXOffsetMin": -6.0,
+        "cameraXSmoothness": 0.2549999952316284,
+        "cameraXSmoothnessInNoRotate": 0.2549999952316284,
+        "cameraXYOffset": [
+            0.0,
+            3.890000104904175,
+            0.0
+        ],
+        "cameraZOffsetMax": -28.979999542236328,
+        "cameraZOffsetMin": -18.770000457763672,
+        "followDistance": 10.0,
+        "followHeight": 2.0,
+        "followPitch": true,
+        "followRoll": false,
+        "followSmoothness": 0.10000000149011612,
+        "followYaw": true,
+        "offset": [
+            -0.30000001192092896,
+            1.5399999618530273,
+            -21.81999969482422
+        ],
+        "rollFollowFactor": 0.1899999976158142,
+        "rollSmoothness": 1.0,
+        "rotationOffset": [
+            0.07999999821186066,
+            0.0,
+            0.0
+        ],
+        "rotationSmoothness": 0.15000000596046448,
+        "smoothness": 0.18000000715255737
+    }
+}

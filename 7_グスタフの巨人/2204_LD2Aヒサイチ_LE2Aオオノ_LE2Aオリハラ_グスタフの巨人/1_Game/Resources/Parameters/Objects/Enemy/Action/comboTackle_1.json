@@ -1,0 +1,11 @@
+{
+    "comboTackle_1": {
+        "Type": 4,
+        "activeTime": 2.700000047683716,
+        "damage": 20.0,
+        "endLagTime": -1.7000000476837158,
+        "lockOnTime": 1.3329999446868896,
+        "speed": 45.70000076293945,
+        "startupTime": 1.100000023841858
+    }
+}

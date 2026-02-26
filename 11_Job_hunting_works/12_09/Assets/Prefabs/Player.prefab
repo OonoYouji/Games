@@ -1,0 +1,74 @@
+{
+    "components": [
+        {
+            "enable": 1,
+            "matrixCalcFlags": 7,
+            "position": {
+                "x": 229.0957794189453,
+                "y": 1.9371049404144287,
+                "z": 321.23712158203125
+            },
+            "rotate": {
+                "w": 0.7071067690849304,
+                "x": 0.0,
+                "y": 0.7071067690849304,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0000050067901611,
+                "z": 1.0000050067901611
+            },
+            "type": "Transform"
+        },
+        {
+            "type": "Variables"
+        },
+        {
+            "enable": 1,
+            "scripts": [
+                {
+                    "enable": true,
+                    "name": "Player"
+                }
+            ],
+            "type": "Script"
+        },
+        {
+            "enable": 1,
+            "radius": 1.0,
+            "state": "Dynamic",
+            "type": "SphereCollider"
+        },
+        {
+            "enable": 1,
+            "material": {
+                "baseColor": {
+                    "w": 1.0,
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "baseTextureGuid": {
+                    "guid": "00000000000000000000000000000000"
+                },
+                "guid": {
+                    "guid": "00000000000000000000000000000000"
+                },
+                "normalTextureGuid": {
+                    "guid": "00000000000000000000000000000000"
+                },
+                "postEffectFlags": 1
+            },
+            "meshPath": "./Assets/Models/Entity/Animal/Wolf.obj",
+            "type": "MeshRenderer"
+        }
+    ],
+    "guid": {
+        "guid": "825478230c46398c7c8a5aec2f1bdca8"
+    },
+    "id": 2,
+    "name": "Player",
+    "parent": null,
+    "prefabName": "Player.prefab"
+}

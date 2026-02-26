@@ -1,0 +1,21 @@
+{
+    "BackWingRight": {
+        "inputRotationSpeed": 2.0,
+        "offsetPos": [
+            0.029999999329447746,
+            -0.009999999776482582,
+            -3.130000114440918
+        ],
+        "offsetRotate": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "returnSpeed": 5.0,
+        "scale": [
+            1.0,
+            1.0,
+            1.0
+        ]
+    }
+}

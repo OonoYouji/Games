@@ -1,0 +1,10 @@
+{
+    "default_chaseStrong_1": {
+        "ComboSize": 3,
+        "HpState": 0,
+        "Index_0": "default_Chase",
+        "Index_1": "default_strongAttack",
+        "Index_2": "default_idle",
+        "RangeType": 2
+    }
+}
